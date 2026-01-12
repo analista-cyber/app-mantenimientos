@@ -699,4 +699,5 @@ st.caption(f"""
 {len(df_final) if not df_final.empty else 0} unidades monitoreadas | 
 {len(df_calendario) if not df_calendario.empty else 0} con fecha estimada | 
 Última actualización: {datetime.now().strftime('%d/%m/%Y %H:%M:%S')}
+
 """)
